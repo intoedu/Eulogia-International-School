@@ -70,7 +70,7 @@ window.EULOGIA_OWN = [
     { name: "University of Science and Technology of Hanoi", place: "베트남" },
     { name: "Fulbright University Vietnam", place: "베트남", tag: "장학금 80%" },
     { name: "S P Jain School of Global Management", key: true, place: "싱가포르", tag: "장학금 90% · 졸업" },
-    { name: "Assumption University", place: "방콕" }
+    { name: "Assumption University", place: "방콕", tag: "졸업 · 항공사 취업" }
   ] },
   { region: "한국", en: "Korea", schools: [
     { name: "Sungkyunkwan University", key: true, place: "성균관대학교" },

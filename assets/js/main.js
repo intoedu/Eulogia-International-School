@@ -30,7 +30,7 @@
     "Honors · 퍼블릭 아이비": "Honors · Public Ivy", "Honors · 장학금 70%": "Honors · 70% scholarship",
     "졸업 · 미국 조지아 한화 취업": "Graduated · now at Hanwha, Georgia (USA)",
     "전액 장학금 · 기숙사 · 생활비": "Full scholarship · housing · living allowance",
-    "장학금 90% + CMSF": "90% + CMSF scholarship", "장학금 90% · 졸업": "90% scholarship · Graduated",
+    "장학금 90% + CMSF": "90% + CMSF scholarship", "장학금 90% · 졸업": "90% scholarship · Graduated", "졸업 · 항공사 취업": "Graduated · now with an airline",
     "마카오": "Macau", "카타르": "Qatar", "두바이": "Dubai", "베트남": "Vietnam", "싱가포르": "Singapore",
     "방콕": "Bangkok", "성균관대학교": "Seoul", "인천 송도": "Songdo, Incheon",
     "최대 75%": "Up to 75%", "Corps of Cadets 장학금": "Corps of Cadets scholarship",
@@ -292,12 +292,12 @@
     var startFor = function (age) { return age < 6 ? 0 : age < 13 ? 1 : age < 18 ? 2 : 3; };
     var copy = EN ? [
       ["Start in Early Years → Grades 1–8 → Texas → U.S. university", "Children begin English and school life in Eulogia Early Years, then continue into the elementary and middle program. From about Grade 8 they can move to a high school in Texas."],
-      ["Start in SOT·Abeka → high school in Texas → Blinn College → U.S. university", "After at least six months at Eulogia and a school recommendation, students can move to a high school in Texas <b>from Grade 8</b>."],
+      ["Start in SOT → high school in Texas → Blinn College → U.S. university", "After at least six months at Eulogia and a school recommendation, students can move to a high school in Texas <b>from Grade 8</b>."],
       ["Start at a high school in Texas → Blinn College → Texas A&M and U.S. universities", "Students prepare at Eulogia for at least six months, then go to a high school in Texas, where <b>dual credit at Blinn College</b> and AP courses give them a head start on university."],
       ["Start at Blinn College → transfer to Texas A&M", "High school graduates study at Blinn College for <b>one to two years</b>, then transfer to Texas A&amp;M. A Blinn nursing pathway is also available."]
     ] : [
       ["유아반에서 출발 → 초·중등 → 텍사스 → 미국 대학", "율로기아 유아반에서 영어와 학교생활을 시작하고, 초·중등 과정으로 이어집니다. 8학년 무렵부터 텍사스 현지 고교로 갈 수 있습니다."],
-      ["초·중등 SOT·Abeka에서 출발 → 텍사스 현지 고교 → 블린 칼리지 → 미국 대학", "율로기아에서 6개월 이상 공부하고 학교 추천을 받으면 <b>8학년부터</b> 텍사스 현지 고교로 진학할 수 있습니다."],
+      ["초·중등 SOT에서 출발 → 텍사스 현지 고교 → 블린 칼리지 → 미국 대학", "율로기아에서 6개월 이상 공부하고 학교 추천을 받으면 <b>8학년부터</b> 텍사스 현지 고교로 진학할 수 있습니다."],
       ["텍사스 현지 고교에서 출발 → 블린 칼리지 → 텍사스 A&M·미국 대학", "율로기아에서 6개월 이상 준비한 뒤 텍사스 현지 고교로 갑니다. 재학 중 <b>블린 칼리지 학점 선이수</b>와 AP를 들어 대학 준비를 앞당깁니다."],
       ["블린 칼리지에서 출발 → 텍사스 A&M 편입", "고교를 마친 학생은 블린 칼리지에서 <b>1~2년</b> 공부한 뒤 텍사스 A&amp;M으로 편입합니다. 블린 간호 과정으로 이어지는 진로도 있습니다."]
     ];
