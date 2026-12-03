@@ -80,7 +80,7 @@ window.EULOGIA_OWN = [
     { name: "Simon Fraser University", key: true }
   ] },
   { region: "호주", en: "Australia", schools: [
-    { name: "International College of Management, Sydney" }
+    { name: "International College of Management, Sydney", tag: "졸업 · 호텔리어 취업" }
   ] }
 ];
 
