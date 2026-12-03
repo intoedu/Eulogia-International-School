@@ -30,7 +30,7 @@
     "Honors · 퍼블릭 아이비": "Honors · Public Ivy", "Honors · 장학금 70%": "Honors · 70% scholarship",
     "졸업 · 미국 조지아 한화 취업": "Graduated · now at Hanwha, Georgia (USA)",
     "전액 장학금 · 기숙사 · 생활비": "Full scholarship · housing · living allowance",
-    "장학금 90% + CMSF": "90% + CMSF scholarship", "장학금 90% · 졸업": "90% scholarship · Graduated", "졸업 · 항공사 취업": "Graduated · now with an airline",
+    "장학금 90% + CMSF": "90% + CMSF scholarship", "장학금 90% · 졸업": "90% scholarship · Graduated", "졸업 · 항공사 취업": "Graduated · now with an airline", "졸업 · 호텔리어 취업": "Graduated · now working as a hotelier",
     "마카오": "Macau", "카타르": "Qatar", "두바이": "Dubai", "베트남": "Vietnam", "싱가포르": "Singapore",
     "방콕": "Bangkok", "성균관대학교": "Seoul", "인천 송도": "Songdo, Incheon",
     "최대 75%": "Up to 75%", "Corps of Cadets 장학금": "Corps of Cadets scholarship",
